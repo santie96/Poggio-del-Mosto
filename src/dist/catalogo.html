@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalogo</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/img/logo_footer.webp"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-md sticky-top">
+      <div class="container-fluid px-4">
+        <a href="./home.html" class="navbar-brand">
+          <img
+            src="./assets/img/logo_navbar.webp"
+            alt="Logo Poggio del Mosto"
+          />
+        </a>
+
+        <!-- Hamburger button-->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarMain"
+          aria-controls="navbarMain"
+          aria-expanded="false"
+          aria-label="Apri navigazione"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav ms-auto align-items-md-center gap-md-1">
+            <li class="nav-item">
+              <a href="./catalogo.html" class="nav-link">Catalogo</a>
+            </li>
+            <li class="nav-item">
+              <a href="./degustazioni.html" class="nav-link">Degustazioni</a>
+            </li>
+            <li class="nav-item">
+              <a href="./eventi.html" class="nav-link">Eventi</a>
+            </li>
+            <li class="nav-item">
+              <a href="./chi_siamo.html" class="nav-link">Chi siamo</a>
+            </li>
+            <li class="nav-item">
+              <a href="./contatti.html" class="nav-link">Contatti</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <h1>I nostri vini</h1>
+      <section class="catalogo">
+        <div id="cnt-vini" class="container-items-catalogo">
+          <!-- popolati da js -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="center-footer col-md-4">
+            <a href="./home.html">
+              <img
+                src="./assets/img/logo_footer.webp"
+                alt="Logo"
+                class="footer-logo"
+              />
+            </a>
+            <p class="footer-description">
+              Vini artigianali dall'anima del territorio, pensati per chi cerca
+              emozioni oltre il calice.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h5 class="fw-bold mb-3">Contatti &amp; Links</h5>
+            <ul class="list-unstyled footer-links">
+              <li class="mb-2">
+                <i class="bi bi-geo-alt-fill me-2"></i>
+                Via Angelo Bargoni 8, Roma, IT
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-envelope-fill me-2"></i>
+                <a href="">info@poggiodelmosto.it</a>
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-telephone-fill me-2"></i>
+                <a href="">+39 0123 56789</a>
+              </li>
+              <li class="mb-2">
+                <i class=""></i>
+                Lun-Ven: 9:00 - 18:00
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h5 class="fw-bold mb-3">Seguici</h5>
+            <div class="social-icons mb-3">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-youtube"></i></a>
+            </div>
+            <p class="footer-description-s">Newsletter</p>
+            <div class="input-group input-group-sm">
+              <input
+                type="email"
+                class="form-control bg-dark text-whnite border-secondary"
+                placeholder="La tua email"
+              />
+              <button class="btn btn-outline-warning btn-sm" type="button">
+                Iscriviti
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row border-top border-secondary pt-4 mt-4">
+          <div class="col-12 text-center">
+            <ul class="list-inline mb-0 small">
+              <li class="list-inline-item">
+                <a href="./privacy.html" target="_blank">Privacy Policy</a>
+              </li>
+              <li class="list-inline-item mx-2 text-secondary">
+                <a href="./cookie.html" target="_blank">Cookie Policy</a>
+              </li>
+              <li class="list-inline-item mx-2 text-secondary">
+                <a href="./termini.html" target="_blank"
+                  >Termini e Condizioni</a
+                >
+              </li>
+            </ul>
+            <p class="small mt-3 mb-0 text-white-50">
+              &copy; 2026 - Poggio del Mosto - Tutti i diritti riservati.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- INICIO MODAL -->
+
+    <div
+      class="modal fade"
+      id="modalAcquistoVino"
+      tabindex="-1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content custom-experience-modal">
+          <button
+            type="button"
+            class="btn-close btn-close-white"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+          <div class="modal-body p-4">
+            <div class="row g-3 mb-3">
+              <div class="col-12 col-md-5">
+                <div
+                  class="img-placeholder d-flex align-items-center justify-content-center"
+                >
+                  <img
+                    id="modal-img-destino"
+                    src=""
+                    style="width: 100%; border-radius: 12px; object-fit: cover"
+                  />
+                </div>
+              </div>
+              <div class="col-12 col-md-7 d-flex flex-column gap-2">
+                <h2 id="modal-titulo-destino" class="title-modale mg0">Nome vino</h2>
+                <hr class="border-warning border-2 opacity-100">
+                <div class="col-12">
+                  <div class="description-box">
+                    <p id="modal-lip-destino" class="mb-0">
+                      Descrizione del vino selezionato
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <form id="form-ordine-vino">
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nomeCliente"
+                    placeholder="Il tuo nome"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="emailCliente"
+                    placeholder="La tua email"
+                    required
+                  />
+                </div>
+                <div class="col-12">
+                  <textarea
+                    class="form-control"
+                    id="messaggioCliente"
+                    placeholder="Eventuali note (opzionale)"
+                    rows="2"
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-12">
+                  <div
+                    class="d-flex justify-content-center align-items-center gap-3 mb-3"
+                  >
+                    <button
+                      type="button"
+                      class="btn-add-carrello-z"
+                      id="btn-decrementa"
+                    >
+                      <i class="bi bi-dash-circle fs-5"></i>
+                    </button>
+                    <span id="contador-qtd" class="fs-4 fw-semibold">1</span>
+                    <button
+                      type="button"
+                      class="btn-add-carrello-z"
+                      id="btn-incrementa"
+                    >
+                      <i class="bi bi-plus-circle fs-5"></i>
+                    </button>
+                  </div>
+                  <button type="submit" class="btn-add-carrello-z w-100 mt-1">
+                    Acquista
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FIM MODAL -->
+    <script src="../../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
