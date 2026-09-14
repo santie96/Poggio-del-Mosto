@@ -586,19 +586,3 @@ Il progetto è stato sviluppato con l'obiettivo di realizzare un sito web modern
 | **Web Integration**   | Google Maps e CDN esterni                           |
 | **Project Structure** | Separazione sorgenti / output / asset               |
 | **Version Control**   | Git e GitHub                                        |
-
----
-
-## 📄 License
-
-Il progetto è distribuito con licenza **ISC**, come indicato nel `package.json`.
-
----
-
-## 👨‍💻 Project
-
-**Poggio del Mosto — Winery Website**
-
-Repository:
-
-[GitHub — Poggio-del-Mosto](https://github.com/santie96/Poggio-del-Mosto)
